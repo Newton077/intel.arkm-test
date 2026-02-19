@@ -1,0 +1,14 @@
+[project]
+name = "arkham-scanner"
+version = "1.0.0"
+description = "Escáner de direcciones sospechosas usando Arkham Intelligence API"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31",
+    "python-dotenv>=1.0",
+    "rich>=13.0",
+    "supabase>=2.0",
+]
+
+[project.scripts]
+arkham-scan = "main:main"
